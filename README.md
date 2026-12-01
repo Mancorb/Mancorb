@@ -35,4 +35,4 @@ Bachelor’s in **Software Engineering** (UAQ)
 ---
 
 ### 🌐 Connect  
-[LinkedIn]([www.linkedin.com/in/andresemilio-miranda](https://github.com/Mancorb))  
+[LinkedIn](https://www.linkedin.com/in/andresemilio-miranda/)  
