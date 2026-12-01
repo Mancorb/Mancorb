@@ -35,4 +35,4 @@ Bachelor’s in **Software Engineering** (UAQ)
 ---
 
 ### 🌐 Connect  
-[LinkedIn](https://www.linkedin.com/in/andres-emilio-miranda-872a67166)  
+[LinkedIn](www.linkedin.com/in/andresemilio-miranda)  
